@@ -1,0 +1,22 @@
+{
+  "name": "小纸 Pico 自用固件（全新刷机）",
+  "version": "v301",
+  "new_install_prompt_erase": false,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "serialType": "cdc",
+      "parts": [
+        { "path": "firmware/merged-v301.bin", "offset": 0 }
+      ]
+    },
+    {
+      "chipFamily": "ESP32-S3",
+      "serialType": "uart",
+      "parts": [
+        { "path": "firmware/merged-v301.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
