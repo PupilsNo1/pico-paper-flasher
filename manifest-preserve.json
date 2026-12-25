@@ -1,6 +1,6 @@
 {
   "name": "小纸 Pico 自用固件",
-  "version": "v301",
+  "version": "v305",
   "new_install_prompt_erase": false,
   "new_install_improv_wait_time": 0,
   "builds": [
@@ -8,16 +8,28 @@
       "chipFamily": "ESP32-S3",
       "serialType": "cdc",
       "parts": [
-        { "path": "firmware/part0.bin", "offset": 0 },
-        { "path": "firmware/part1.bin", "offset": 57344 }
+        {
+          "path": "firmware/part0-v305.bin",
+          "offset": 0
+        },
+        {
+          "path": "firmware/part1-v305.bin",
+          "offset": 57344
+        }
       ]
     },
     {
       "chipFamily": "ESP32-S3",
       "serialType": "uart",
       "parts": [
-        { "path": "firmware/part0.bin", "offset": 0 },
-        { "path": "firmware/part1.bin", "offset": 57344 }
+        {
+          "path": "firmware/part0-v305.bin",
+          "offset": 0
+        },
+        {
+          "path": "firmware/part1-v305.bin",
+          "offset": 57344
+        }
       ]
     }
   ]
