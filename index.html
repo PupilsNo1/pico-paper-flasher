@@ -1,9 +1,9 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>小纸 Pico 一键刷机</title>
+<title>灏忕焊 Pico 涓€閿埛鏈?/title>
 <style>
   :root{color-scheme:light;--ink:#24201a;--muted:#756b5e;--line:#ded4c3;--paper:#faf6ed;--accent:#8f3523;--card:#fffdf8}
   *{box-sizing:border-box}
@@ -39,73 +39,74 @@
   <header>
     <div class="logo">P</div>
     <div>
-      <h1>小纸 Pico 一键刷机</h1>
-      <p class="sub">固件版本 v300 · 2026-12-25</p>
-      <p class="sub">本次更新：锁屏唤醒修复、移除卡片盒、电量右上角、书架长按背面、在读页设为待读</p>
+      <h1>灏忕焊 Pico 涓€閿埛鏈?/h1>
+      <p class="sub">鍥轰欢鐗堟湰 v300 路 2026-12-25</p>
+      <p class="sub">鏈鏇存柊锛氶攣灞忓敜閱掍慨澶嶃€佺Щ闄ゅ崱鐗囩洅銆佺數閲忓彸涓婅銆佷功鏋堕暱鎸夎儗闈€佸湪璇婚〉璁句负寰呰</p>
     </div>
   </header>
 
   <div class="card">
-    <h2>开始前</h2>
+    <h2>寮€濮嬪墠</h2>
     <ul>
-      <li>设备必须用<strong>能传数据的 USB 线</strong>连接到电脑或安卓手机；只能充电的线不行。</li>
-      <li>推荐浏览器：电脑上的 Chrome / Edge；安卓手机使用 Chrome + USB OTG。</li>
-      <li>iPhone / iPad 浏览器不支持 Web Serial，无法用本页面直接刷机。</li>
-      <li>本板没有 BOOT 键；页面会自动让设备进入下载模式。若没有识别到串口，先拔插一次 USB，再刷新本页重试。</li>
+      <li>璁惧蹇呴』鐢?strong>鑳戒紶鏁版嵁鐨?USB 绾?/strong>杩炴帴鍒扮數鑴戞垨瀹夊崜鎵嬫満锛涘彧鑳藉厖鐢电殑绾夸笉琛屻€?/li>
+      <li>鎺ㄨ崘娴忚鍣細鐢佃剳涓婄殑 Chrome / Edge锛涘畨鍗撴墜鏈轰娇鐢?Chrome + USB OTG銆?/li>
+      <li>iPhone / iPad 娴忚鍣ㄤ笉鏀寔 Web Serial锛屾棤娉曠敤鏈〉闈㈢洿鎺ュ埛鏈恒€?/li>
+      <li>鏈澘娌℃湁 BOOT 閿紱椤甸潰浼氳嚜鍔ㄨ璁惧杩涘叆涓嬭浇妯″紡銆傝嫢娌℃湁璇嗗埆鍒颁覆鍙ｏ紝鍏堟嫈鎻掍竴娆?USB锛屽啀鍒锋柊鏈〉閲嶈瘯銆?/li>
     </ul>
-    <div class="warn"><strong>刷机过程中不要拔线、不要关闭页面。</strong> 完成后设备会自动重启。第一次刷机前，建议先确认自己有可用的 USB 数据线。</div>
+    <div class="warn"><strong>鍒锋満杩囩▼涓笉瑕佹嫈绾裤€佷笉瑕佸叧闂〉闈€?/strong> 瀹屾垚鍚庤澶囦細鑷姩閲嶅惎銆傜涓€娆″埛鏈哄墠锛屽缓璁厛纭鑷繁鏈夊彲鐢ㄧ殑 USB 鏁版嵁绾裤€?/div>
   </div>
 
   <div class="card">
-    <h2>选择刷机方式</h2>
+    <h2>閫夋嫨鍒锋満鏂瑰紡</h2>
     <div class="buttons">
       <div class="button-row">
-        <esp-web-install-button manifest="manifest-preserve.json">
-          <button slot="activate" class="primary">保留设置刷机 / 升级</button>
-          <span slot="unsupported">当前浏览器不支持 Web Serial，请换 Chrome / Edge。</span>
-          <span slot="not-allowed">此页面必须通过 HTTPS 或 localhost 打开。</span>
+        <esp-web-install-button manifest="manifest-preserve-v300.json">
+          <button slot="activate" class="primary">淇濈暀璁剧疆鍒锋満 / 鍗囩骇</button>
+          <span slot="unsupported">褰撳墠娴忚鍣ㄤ笉鏀寔 Web Serial锛岃鎹?Chrome / Edge銆?/span>
+          <span slot="not-allowed">姝ら〉闈㈠繀椤婚€氳繃 HTTPS 鎴?localhost 鎵撳紑銆?/span>
         </esp-web-install-button>
-        <esp-web-install-button manifest="manifest-full.json">
-          <button slot="activate" class="secondary">全新刷机 / 清空设置</button>
-          <span slot="unsupported">当前浏览器不支持 Web Serial，请换 Chrome / Edge。</span>
-          <span slot="not-allowed">此页面必须通过 HTTPS 或 localhost 打开。</span>
+        <esp-web-install-button manifest="manifest-full-v300.json">
+          <button slot="activate" class="secondary">鍏ㄦ柊鍒锋満 / 娓呯┖璁剧疆</button>
+          <span slot="unsupported">褰撳墠娴忚鍣ㄤ笉鏀寔 Web Serial锛岃鎹?Chrome / Edge銆?/span>
+          <span slot="not-allowed">姝ら〉闈㈠繀椤婚€氳繃 HTTPS 鎴?localhost 鎵撳紑銆?/span>
         </esp-web-install-button>
       </div>
     </div>
-    <p><strong>保留设置：</strong>适合已有设备升级，会保留 NVS 中的设置、阅读进度、书签、摘录顺序号等；TF 卡上的文件不受影响。</p>
-    <p><strong>全新刷机：</strong>适合第一次使用或需要彻底恢复。会写回空白 NVS，设备上的设置和阅读进度会被清空；TF 卡上的图书、字体、封面和摘录文件不会被格式化。</p>
+    <p><strong>淇濈暀璁剧疆锛?/strong>閫傚悎宸叉湁璁惧鍗囩骇锛屼細淇濈暀 NVS 涓殑璁剧疆銆侀槄璇昏繘搴︺€佷功绛俱€佹憳褰曢『搴忓彿绛夛紱TF 鍗′笂鐨勬枃浠朵笉鍙楀奖鍝嶃€?/p>
+    <p><strong>鍏ㄦ柊鍒锋満锛?/strong>閫傚悎绗竴娆′娇鐢ㄦ垨闇€瑕佸交搴曟仮澶嶃€備細鍐欏洖绌虹櫧 NVS锛岃澶囦笂鐨勮缃拰闃呰杩涘害浼氳娓呯┖锛汿F 鍗′笂鐨勫浘涔︺€佸瓧浣撱€佸皝闈㈠拰鎽樺綍鏂囦欢涓嶄細琚牸寮忓寲銆?/p>
   </div>
 
   <div class="card">
-    <h2>操作步骤</h2>
+    <h2>鎿嶄綔姝ラ</h2>
     <ol>
-      <li>用 USB 线连接设备和电脑/手机。</li>
-      <li>点击上面的“保留设置刷机 / 升级”（首次使用也可以点“全新刷机 / 清空设置”）。</li>
-      <li>浏览器弹出串口选择框时，选择设备对应的串口。Windows 上常见为 <code>COMx</code> 或“USB 串行设备”；macOS 常见为 <code>/dev/cu.usbmodem*</code>。</li>
-      <li>等待页面写入、校验并提示完成；设备会自动重启。</li>
-      <li>若没有自动识别：拔插 USB，刷新页面后重试；仍然失败时按“故障排查”处理。</li>
+      <li>鐢?USB 绾胯繛鎺ヨ澶囧拰鐢佃剳/鎵嬫満銆?/li>
+      <li>鐐瑰嚮涓婇潰鐨勨€滀繚鐣欒缃埛鏈?/ 鍗囩骇鈥濓紙棣栨浣跨敤涔熷彲浠ョ偣鈥滃叏鏂板埛鏈?/ 娓呯┖璁剧疆鈥濓級銆?/li>
+      <li>娴忚鍣ㄥ脊鍑轰覆鍙ｉ€夋嫨妗嗘椂锛岄€夋嫨璁惧瀵瑰簲鐨勪覆鍙ｃ€俉indows 涓婂父瑙佷负 <code>COMx</code> 鎴栤€淯SB 涓茶璁惧鈥濓紱macOS 甯歌涓?<code>/dev/cu.usbmodem*</code>銆?/li>
+      <li>绛夊緟椤甸潰鍐欏叆銆佹牎楠屽苟鎻愮ず瀹屾垚锛涜澶囦細鑷姩閲嶅惎銆?/li>
+      <li>鑻ユ病鏈夎嚜鍔ㄨ瘑鍒細鎷旀彃 USB锛屽埛鏂伴〉闈㈠悗閲嶈瘯锛涗粛鐒跺け璐ユ椂鎸夆€滄晠闅滄帓鏌モ€濆鐞嗐€?/li>
     </ol>
-    <div class="ok"><strong>提示：</strong>“保留设置”刷机不会清空 TF 卡。图书、字体、封面、摘录和导出文件都保存在 TF 卡上。</div>
+    <div class="ok"><strong>鎻愮ず锛?/strong>鈥滀繚鐣欒缃€濆埛鏈轰笉浼氭竻绌?TF 鍗°€傚浘涔︺€佸瓧浣撱€佸皝闈€佹憳褰曞拰瀵煎嚭鏂囦欢閮戒繚瀛樺湪 TF 鍗′笂銆?/div>
   </div>
 
   <div class="card">
-    <h2>故障排查</h2>
+    <h2>鏁呴殰鎺掓煡</h2>
     <ul>
-      <li>看不到串口选择框：确认浏览器为桌面 Chrome/Edge 或 Android Chrome；换一根能传输数据的 USB 线。</li>
-      <li>设备没有被识别：拔插 USB；等待几秒后刷新页面再试。</li>
-      <li>页面提示不支持：手机端请更新到较新的 Chrome；iPhone 请改用电脑。</li>
-      <li>还是失败：用电脑下载完整固件和源码包，按包内“开发与升级说明”使用 esptool 刷机。</li>
+      <li>鐪嬩笉鍒颁覆鍙ｉ€夋嫨妗嗭細纭娴忚鍣ㄤ负妗岄潰 Chrome/Edge 鎴?Android Chrome锛涙崲涓€鏍硅兘浼犺緭鏁版嵁鐨?USB 绾裤€?/li>
+      <li>璁惧娌℃湁琚瘑鍒細鎷旀彃 USB锛涚瓑寰呭嚑绉掑悗鍒锋柊椤甸潰鍐嶈瘯銆?/li>
+      <li>椤甸潰鎻愮ず涓嶆敮鎸侊細鎵嬫満绔鏇存柊鍒拌緝鏂扮殑 Chrome锛沬Phone 璇锋敼鐢ㄧ數鑴戙€?/li>
+      <li>杩樻槸澶辫触锛氱敤鐢佃剳涓嬭浇瀹屾暣鍥轰欢鍜屾簮鐮佸寘锛屾寜鍖呭唴鈥滃紑鍙戜笌鍗囩骇璇存槑鈥濅娇鐢?esptool 鍒锋満銆?/li>
     </ul>
   </div>
 
   <div class="card">
-    <h2>文件</h2>
-    <p><a class="link" href="firmware/merged.bin" download>下载完整固件 merged.bin</a></p>
-    <p class="muted">完整固件会包含全部设置分区；手动刷写时会覆盖 NVS。网页上的“保留设置”按钮使用切分后的两个分区文件。</p>
+    <h2>鏂囦欢</h2>
+    <p><a class="link" href="firmware/merged-v300.bin" download>涓嬭浇瀹屾暣鍥轰欢 merged.bin</a></p>
+    <p class="muted">瀹屾暣鍥轰欢浼氬寘鍚叏閮ㄨ缃垎鍖猴紱鎵嬪姩鍒峰啓鏃朵細瑕嗙洊 NVS銆傜綉椤典笂鐨勨€滀繚鐣欒缃€濇寜閽娇鐢ㄥ垏鍒嗗悗鐨勪袱涓垎鍖烘枃浠躲€?/p>
   </div>
 
-  <footer>小纸 Pico · Read Pico · 本页仅用于本机设备固件刷写</footer>
+  <footer>灏忕焊 Pico 路 Read Pico 路 鏈〉浠呯敤浜庢湰鏈鸿澶囧浐浠跺埛鍐?/footer>
 </div>
 <script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
 </body>
 </html>
+
