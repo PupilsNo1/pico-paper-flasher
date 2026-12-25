@@ -1,0 +1,25 @@
+﻿{
+  "name": "灏忕焊 Pico 鑷敤鍥轰欢",
+  "version": "v300",
+  "new_install_prompt_erase": false,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "serialType": "cdc",
+      "parts": [
+        { "path": "firmware/part0-v300.bin", "offset": 0 },
+        { "path": "firmware/part1-v300.bin", "offset": 57344 }
+      ]
+    },
+    {
+      "chipFamily": "ESP32-S3",
+      "serialType": "uart",
+      "parts": [
+        { "path": "firmware/part0-v300.bin", "offset": 0 },
+        { "path": "firmware/part1-v300.bin", "offset": 57344 }
+      ]
+    }
+  ]
+}
+
