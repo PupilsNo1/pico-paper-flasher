@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小纸 Pico 固件刷机页</title>
+<style>
+:root{color-scheme:light;--ink:#24201a;--muted:#756b5e;--line:#ded4c3;--paper:#faf6ed;--accent:#8f3523;--card:#fffdf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 70px}
+h1{font-size:30px;letter-spacing:-.02em;margin:0 0 12px}
+h2{font-size:22px;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--line)}
+p{margin:9px 0}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+code{background:#f1eadd;border:1px solid var(--line);border-radius:6px;padding:1px 5px;font-size:.92em}
+li{margin:6px 0}
+.foot{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body><main>
+<h1>小纸 Pico 固件刷机页</h1>
+<p>在线地址：<a href="https://pupilsno1.github.io/pico-paper-flasher/">https://pupilsno1.github.io/pico-paper-flasher/</a></p>
+<p>本目录与在线页内容一致。页面需要 HTTPS 或 localhost 才能使用 Web Serial；直接双击 <code>index.html</code> 以 <code>file://</code> 打开通常不能用于刷机。</p>
+<ul>
+<li><code>manifest-preserve.json</code>：保留 NVS 刷机（part0 + part1）</li>
+<li><code>manifest-full.json</code>：全新刷机（merged.bin）</li>
+<li><code>firmware/</code>：对应固件文件</li>
+</ul>
+<p>当前版本 v301，2026-12-25。更新内容：阅读静止浅睡、触摸/电源键唤醒、自动锁屏定时检查。</p>
+<p>更新固件时，替换 <code>firmware/</code> 下的文件并修改两个 manifest 的 <code>version</code>，同时更新 <code>index.html</code> 上的版本文案。</p>
+<div class="foot">小纸 Pico 自用固件 v301 · 2026-12-25</div>
+</main></body></html>
