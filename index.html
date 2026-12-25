@@ -40,8 +40,8 @@
     <div class="logo">P</div>
     <div>
       <h1>小纸 Pico 一键刷机</h1>
-      <p class="sub">固件版本 v301 · 2026-12-25</p>
-      <p class="sub">本次更新：阅读静止浅睡、触摸/电源键唤醒、自动锁屏定时检查；工具栏/摘录/预渲染期间保持唤醒，短点击唤醒暂不补发</p>
+      <p class="sub">固件版本 v305 · 2026-12-26</p>
+      <p class="sub">本次更新：阅读背景（即时切换、墨量 0–100 可调、十格显示，非默认背景去页眉/页脚分割线）；WiFi 传书修复并支持封面/背景上传、重命名和删除；封面选择可预览或直接应用；上传保持原文件名；透明锁屏 Locked 留白缩小</p>
     </div>
   </header>
 
@@ -60,12 +60,12 @@
     <h2>选择刷机方式</h2>
     <div class="buttons">
       <div class="button-row">
-        <esp-web-install-button manifest="manifest-preserve-v301.json">
+        <esp-web-install-button manifest="manifest-preserve-v305.json">
           <button slot="activate" class="primary">保留设置刷机 / 升级</button>
           <span slot="unsupported">当前浏览器不支持 Web Serial，请换 Chrome / Edge。</span>
           <span slot="not-allowed">此页面必须通过 HTTPS 或 localhost 打开。</span>
         </esp-web-install-button>
-        <esp-web-install-button manifest="manifest-full-v301.json">
+        <esp-web-install-button manifest="manifest-full-v305.json">
           <button slot="activate" class="secondary">全新刷机 / 清空设置</button>
           <span slot="unsupported">当前浏览器不支持 Web Serial，请换 Chrome / Edge。</span>
           <span slot="not-allowed">此页面必须通过 HTTPS 或 localhost 打开。</span>
@@ -100,7 +100,7 @@
 
   <div class="card">
     <h2>文件</h2>
-    <p><a class="link" href="firmware/merged-v301.bin" download>下载完整固件 merged.bin</a></p>
+    <p><a class="link" href="firmware/merged-v305.bin" download>下载完整固件 merged.bin</a></p>
     <p class="muted">完整固件会包含全部设置分区；手动刷写时会覆盖 NVS。网页上的“保留设置”按钮使用切分后的两个分区文件。</p>
   </div>
 
