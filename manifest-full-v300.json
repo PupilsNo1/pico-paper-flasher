@@ -1,5 +1,5 @@
-﻿{
-  "name": "灏忕焊 Pico 鑷敤鍥轰欢锛堝叏鏂板埛鏈猴級",
+{
+  "name": "小纸 Pico 自用固件（全新刷机）",
   "version": "v300",
   "new_install_prompt_erase": false,
   "new_install_improv_wait_time": 0,
@@ -20,4 +20,3 @@
     }
   ]
 }
-
