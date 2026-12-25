@@ -1,5 +1,5 @@
-﻿{
-  "name": "灏忕焊 Pico 鑷敤鍥轰欢",
+{
+  "name": "小纸 Pico 自用固件",
   "version": "v300",
   "new_install_prompt_erase": false,
   "new_install_improv_wait_time": 0,
@@ -22,4 +22,3 @@
     }
   ]
 }
-
