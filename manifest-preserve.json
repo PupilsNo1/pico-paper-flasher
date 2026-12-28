@@ -1,6 +1,6 @@
 {
   "name": "小纸 Pico 自用固件",
-  "version": "v305",
+  "version": "v312",
   "new_install_prompt_erase": false,
   "new_install_improv_wait_time": 0,
   "builds": [
@@ -9,11 +9,11 @@
       "serialType": "cdc",
       "parts": [
         {
-          "path": "firmware/part0-v305.bin",
+          "path": "firmware/part0-v312.bin",
           "offset": 0
         },
         {
-          "path": "firmware/part1-v305.bin",
+          "path": "firmware/part1-v312.bin",
           "offset": 57344
         }
       ]
@@ -23,11 +23,11 @@
       "serialType": "uart",
       "parts": [
         {
-          "path": "firmware/part0-v305.bin",
+          "path": "firmware/part0-v312.bin",
           "offset": 0
         },
         {
-          "path": "firmware/part1-v305.bin",
+          "path": "firmware/part1-v312.bin",
           "offset": 57344
         }
       ]
