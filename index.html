@@ -40,14 +40,14 @@
     <div class="logo">P</div>
     <div>
       <h1>小纸 Pico 一键刷机</h1>
-      <p class="sub">固件版本 v332 · 2026-12-30</p>
-      <p class="sub">本次更新（v319–v332）：书架目录索引：TF 卡 1 MB 以上 TXT 索引未完成时显示虚线，完成后仅局部刷新为实线，其他书显示实线；新增「建立索引」与后台单遍索引、候选池复用，传书返回或关闭 U 盘后自动排队，缓存支持失效重建与孤儿清理；修复《隐墙》等 EPUB 因 ZIP 路径含冒号打不开的问题；书架长按「背面」按钮加大并移除「取消」；阅读进度取消字号 4 的倍数限制；章节切换提前预取下一章正文和摘录并延后进度落盘，减少换章等待；修复热点/传书后书架刷新与后台任务退出竞态。</p>
+      <p class="sub">固件版本 v337 · 2027-01-01</p>
+      <p class="sub">本次更新（v333–v337）：自动翻页：长按阅读工具卡的「翻页特效」可开关并调整间隔，默认 15 秒、范围 5–40 秒（最小步进 1 秒），三种翻页特效均可用；自动翻页只在当前阅读会话有效，退出阅读或进入目录、书签、设置等界面自动关闭，间隔数值保留供下次沿用；阅读期间不自动锁屏、不自动关机，工具卡、图片、注释等覆盖层打开时暂停。排版：两端对齐行的字内间距统一，余量留在行尾；非两端对齐行沿用本页最近对齐行的字距，距离相同时优先上方，注号点击命中同步按字距计算。EPUB 脚注：支持多看和 EPUB 3 的常见注号/注释结构，也支持带文件名的同文件链接及回链锚点格式；点注号从下方弹出注释卡，注释正文从正文移除，回链不会反向当成注释，图片注号显示 *；注释卡打开时自动翻页暂停、自动锁屏延后。</p>
     </div>
   </header>
 
   <div class="card">
     <h2>使用说明书（基础版 v318）</h2>
-    <p>随页保留基础版说明书，包含书架、阅读、工具栏、字体/背景、目录/书签/摘录、系统设置、WiFi 传书和注意事项；v332 新增的索引、传书自动索引和换章优化见上方更新说明。</p>
+    <p>随页保留基础版说明书，包含书架、阅读、工具栏、字体/背景、目录/书签/摘录、系统设置、WiFi 传书和注意事项；v337 新增的自动翻页、字距与 EPUB 脚注见上方更新说明。</p>
     <p><a class="link" href="manual-v318.pdf" target="_blank" rel="noopener">打开 PDF 说明书</a> · <a class="link" href="manual-v318.docx" download>下载 Word 版</a></p>
   </div>
 
@@ -66,12 +66,12 @@
     <h2>选择刷机方式</h2>
     <div class="buttons">
       <div class="button-row">
-        <esp-web-install-button manifest="manifest-preserve-v332.json">
+        <esp-web-install-button manifest="manifest-preserve-v337.json">
           <button slot="activate" class="primary">保留设置刷机 / 升级</button>
           <span slot="unsupported">当前浏览器不支持 Web Serial，请换 Chrome / Edge。</span>
           <span slot="not-allowed">此页面必须通过 HTTPS 或 localhost 打开。</span>
         </esp-web-install-button>
-        <esp-web-install-button manifest="manifest-full-v332.json">
+        <esp-web-install-button manifest="manifest-full-v337.json">
           <button slot="activate" class="secondary">全新刷机 / 清空设置</button>
           <span slot="unsupported">当前浏览器不支持 Web Serial，请换 Chrome / Edge。</span>
           <span slot="not-allowed">此页面必须通过 HTTPS 或 localhost 打开。</span>
@@ -106,12 +106,12 @@
 
   <div class="card">
     <h2>文件</h2>
-    <p><a class="link" href="firmware/merged-v332.bin" download>下载完整固件 merged.bin</a></p>
+    <p><a class="link" href="firmware/merged-v337.bin" download>下载完整固件 merged.bin</a></p>
     <p><a class="link" href="manual-v318.pdf" target="_blank" rel="noopener">下载 / 查看基础说明书 PDF</a> · <a class="link" href="manual-v318.docx" download>Word 版</a></p>
     <p class="muted">完整固件会包含全部设置分区；手动刷写时会覆盖 NVS。网页上的“保留设置”按钮使用切分后的两个分区文件。</p>
   </div>
 
-  <footer>小纸 Pico · Read Pico · 固件 v332 发布（基础说明书 v318）</footer>
+  <footer>小纸 Pico · Read Pico · 固件 v337 发布（基础说明书 v318）</footer>
 </div>
 <script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
 </body>
